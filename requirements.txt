@@ -1,2 +1,3 @@
 pyrogram==2.0.106
+telethon==1.36.0
 py-tgcalls==2.1.0
