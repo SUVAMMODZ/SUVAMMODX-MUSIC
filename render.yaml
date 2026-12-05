@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: music-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python music.py
+    plan: free
+    envVars:
+      - key: API_ID
+        value: "30696661"
+      - key: API_HASH
+        value: "04b37c9d76c1207246805cf71cb07681"
+      - key: BOT_TOKEN
+        value: "8437120440:AAH-xXNQ2b1QMQHuuCgyMQ1z1XiRbzH8lr4"
+      - key: USER_SESSION_STRING
+        value: "1BVtsOKMBu062xWnW91zxgBHQ2yd5O28hVmDFLerqM3I04Y2loHQPaL-YrtplnZTVwMDHWv1mde0eNh2c2g37DpcQvW5ZnN5KLCnQLKaPVN1m-DmeYxKzHR1IJaNWPZ5j-Jr66YonKcD4c7nmUTgwjFm-Qio8VpTcuo2NKE1q_rvzF-nDzQLdXPAmISC9Z5Om9DSdPZLBNCOX-u_syA2C4RocF7Mw-VV3QvmxCjJGkOjBjRw7BDFyoITqipM7ADoms5c9HRM-Dw_1uK6THB0F3WOGdJ1zlbYRpFPxc3ldBpNJG5IJGSw_6SwjkYRkam4kPlabH-ZawJzKA-D0CxQD_nLEI9wtD9A="
